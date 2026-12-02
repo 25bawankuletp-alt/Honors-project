@@ -1,0 +1,3 @@
+Model,Test Accuracy
+PyTorch CRNN,0.5100806451612904
+TensorFlow CRNN,0.5
